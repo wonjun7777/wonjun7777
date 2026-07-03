@@ -1,4 +1,5 @@
-## Hi there 👋
+### Practical Security · Digital Forensics · System Analysis.
+## 디지털 포렌식과 시스템 해킹의 실무보안을 배우고 있습니다.
 
 <!--
 **wonjun7777/wonjun7777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
