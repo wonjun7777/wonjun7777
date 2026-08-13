@@ -1,5 +1,5 @@
-###         Practical Security · Digital Forensics · System Analysis.
-##         디지털 포렌식과 시스템 보안을 중심으로 실무형 보안을 공부하고 있습니다.
+###         Practical Security · System Analysis.
+##         시스템 보안을 중심으로 실무형 보안을 공부하고 있습니다.
 
 <!--
 **wonjun7777/wonjun7777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
