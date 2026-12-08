@@ -1,17 +1,11 @@
-###         Practical Security · System Analysis.
-##         시스템 보안을 중심으로 실무형 보안을 공부하고 있습니다.
+```c
+/* Find out who I am. */
 
-<!--
-**wonjun7777/wonjun7777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+const char flag[] =
+    "flag{"
+        "name: Wonjun, "
+        "role: Aspiring Security Researcher, "
+        "focus: Pwnable & Forensics, "
+        "stack: C, ASM, Python"
+    "}";
+```
